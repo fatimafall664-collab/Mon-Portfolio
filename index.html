@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon_Portfolio</title>
+<meta name="description" content="Portfolio de Fatima Fall - Développeuse Full-Stack">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        primary: '#1e3a8a',
+        secondary: '#e0f2fe'
+      },
+      transitionDuration: {
+        '400': '400ms'
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-gradient-to-br from-primary to-secondary text-gray-900 dark:bg-gray-950 dark:text-white transition-colors duration-500">
+<nav class="fixed w-full z-50 bg-gradient-to-br from-primary to-secondary backdrop-blur-md border-b border-blue-700">
+  <div class="max-w-7xl mx-auto px-8 h-20 flex justify-between items-center">
+    <div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Fatima Fall</div>
+    <div class="hidden md:flex items-center space-x-8 font-medium">
+      <a href="#hero" class="hover:text-blue-400 transition">Présentation</a>
+      <a href="#about" class="hover:text-blue-400 transition">À propos</a>
+      <a href="#formation" class="hover:text-blue-400 transition">Formation</a>
+      <a href="#experience" class="hover:text-blue-400 transition">Expériences</a>
+      <a href="#competences" class="hover:text-blue-400 transition">Compétences</a>
+      <a href="#projets" class="hover:text-blue-400 transition">Projets</a>
+      <a href="#contact" class="bg-white text-primary px-5 py-2 rounded-full hover:bg-blue-400 hover:text-white transition">Contact</a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-2xl">Menu</button>
+  </div>
+
+  <div id="mobileMenu" class="md:hidden bg-gradient-to-br from-primary to-secondary p-4 space-y-4 shadow-xl hidden">
+    <a href="#hero" class="block">Présentation</a>
+    <a href="#about" class="block">À propos</a>
+    <a href="#formation" class="block">Formation</a>
+    <a href="#experience" class="block">Expériences</a>
+    <a href="#competences" class="block">Compétences</a>
+    <a href="#projets" class="block">Projets</a>
+    <a href="#contact" class="block">Contact</a>
+  </div>
+</nav>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+</script>
+<section id="hero" class="min-h-screen flex items-center pt-20 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Développeuse <span class="italic">Full-Stack</span></h1>
+      <p class="text-xl mb-8 opacity-90">Étudiante en informatique passionnée par le développement web, la création d’interfaces modernes et performantes.</p>
+      <div class="flex gap-4">
+        <a href="#projets" class="px-10 py-5 bg-white text-primary rounded-xl font-bold hover:scale-105 transition duration-400">Mes Projets</a>
+        <a href="#contact" class="px-10 py-5 border border-white rounded-xl font-bold hover:bg-white hover:text-primary transition duration-400">Me contacter</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-4xl mx-auto text-center space-y-8">
+    <h2 class="text-3xl font-bold mb-16">À propos de moi</h2>
+    <p class="text-lg">Je suis Fatima Fall , étudiante en genie informatique, toujours curieuse de découvrir de nouvelles technologies. J’adore expérimenter avec le code et relever des défis qui me poussent à apprendre et à créer des projets concrets.</p>
+  </div>
+</section>
+
+<section id="formation" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-16">Formation</h2>
+    <div class="bg-white p-10 rounded-2xl shadow hover:scale-105 transition duration-400 text-primary">
+      <h3 class="text-xl font-bold">Licence en Informatique</h3>
+      <p>En cours</p>
+    </div>
+  </div>
+</section>
+<section id="experience" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-16">Expériences professionnelles</h2>
+    <p class="bg-white p-10 rounded-2xl shadow hover:scale-105 transition duration-400 text-primary text-left">
+      Durant mon stage, j’ai participé à la réalisation de câblage structuré pour réseaux informatiques, à l’installation et la maintenance de connexions filaires et périphériques, à la création et gestion de sites WordPress , ainsi qu’à la retouche photo et création de visuels avec Adobe Photoshop pour les supports numériques.
+    </p>
+  </div>
+</section>
+<section id="competences" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary text-white">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-16">Compétences</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="p-6 bg-white rounded-2xl hover:bg-primary transition duration-400 text-primary">HTML</div>
+      <div class="p-6 bg-white rounded-2xl hover:bg-primary transition duration-400 text-primary">CSS / Tailwind</div>
+      <div class="p-6 bg-white rounded-2xl hover:bg-primary transition duration-400 text-primary">JavaScript</div>
+      <div class="p-6 bg-white rounded-2xl hover:bg-primary transition duration-400 text-primary">Java</div>
+    </div>
+  </div>
+</section>
+
+<section id="projets" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-16">Projets réalisés</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white p-6 rounded-3xl shadow hover:scale-105 transition duration-400 text-primary">
+        <img src="img/2F.jpg" alt="Site Web Immobilier" class="w-full h-48 object-cover rounded-2xl mb-4">
+        <h3 class="text-2xl font-bold mb-2">Site Web Immobilier</h3>
+        <a href="img/2F.jpg" class="font-bold hover:underline">Voir projet</a>
+      </div>
+      <div class="bg-white p-6 rounded-3xl shadow hover:scale-105 transition duration-400 text-primary">
+        <img src="img/Fatima.jpg" alt="Application Gestion Bancaire" class="w-full h-48 object-cover rounded-2xl mb-4">
+        <h3 class="text-2xl font-bold mb-2">Calculatrice</h3>
+        <a href="img/Fatima.jpg" class="font-bold hover:underline">Voir projet</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="py-32 px-8 bg-gradient-to-br from-primary to-secondary">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-8">Contactez-moi</h2>
+    <p class="mb-8">
+    <form class="space-y-4">
+      <input type="text" name="name" placeholder="Nom" class="w-full p-4 rounded-xl text-gray-900" required>
+      <input type="email" name="email" placeholder="Email" class="w-full p-4 rounded-xl text-gray-900" required>
+      <textarea name="message" placeholder="Message" class="w-full p-4 rounded-xl text-gray-900 h-32" required></textarea>
+      <button type="submit" class="w-full py-4 bg-white text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition duration-400">Envoyer</button>
+    </form>
+  </div>
+</section>
+<footer class="py-12 px-8 text-center bg-gradient-to-br from-primary to-secondary border-t border-blue-700">
+  <div class="flex justify-center space-x-6 mb-4">
+    <a href="https://github.com/fatimafall664-collab" target="_blank" class="hover:text-white transition">GitHub</a>
+    <a href="https://www.snapchat.com" target="_blank" class="hover:text-white transition">Snapchat</a>
+  </div>
+  <p class="text-center">Email : <a href="mailto:fatimafall664@gmail.com" class="underline">fatimafall664@gmail.com</a> | Téléphone : <a href="tel:+22177-283-57 65" class="underline">+221 77 283 57 65</a></p>
+</footer>
+</body>
+</html>
